@@ -1,0 +1,20 @@
+{
+  "version": "1.1.46",
+  "rc": 1,
+  "branch": "rc/1.1.46-rc.1",
+  "baseMaster": "f059bf4549a1da610c1b4d886026b74b958c2a17",
+  "baseTag": "v1.1.45",
+  "tasks": [
+    27
+  ],
+  "taskRepository": "ControleOnline/ui-financial",
+  "frozen": true,
+  "repositories": {
+    "ControleOnline/ui-financial": "dda656d3321ee3481bf80aa3399b158725a5b98c"
+  },
+  "sources": {
+    "task-27": "f1cbe411045b6b1ffd381ac9f0ba2bc6c88bf281",
+    "dev": "6de47acc32d85002dbf12bc809cee8c0f050543c",
+    "staging": "c3d99c1c1d43886f03bcb8a28a63d02fd0435a66"
+  }
+}
